@@ -1,0 +1,19 @@
+.catalog-container {
+  text-align: center;
+  padding: 2rem;
+}
+
+.catalog-title {
+  margin-bottom: 1rem;
+  color: #2e7d32;
+  font-size: 1.8rem;
+}
+
+.catalog-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center; /* centers the items */
+  align-items: flex-start;
+  gap: 20px;
+}
+
